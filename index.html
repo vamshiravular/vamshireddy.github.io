@@ -1,142 +1,136 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101b2b">
-  <meta name="description" content="Vamshi Reddy is a data engineer building Microsoft Fabric, Azure Databricks, Spark, and Kafka pipelines for analytics.">
-  <title>Vamshi Reddy | Data Engineer</title>
-  <style>
-    :root { color-scheme: dark; --bg:#101b2b; --panel:#172539; --panel2:#1d2e44; --line:#33475e; --text:#f5f7fb; --muted:#b9c8d9; --accent:#83e0d4; --gold:#f2c879; }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
-    a { color:inherit; text-underline-offset:.2em; }
-    a:hover { color:var(--accent); }
-    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
-    .wrap { width:min(1120px,calc(100% - 40px)); margin:auto; }
-    .skip { position:absolute; top:-60px; left:12px; padding:10px 14px; background:var(--gold); color:#101b2b; z-index:10; }
-    .skip:focus { top:12px; }
-    header { border-bottom:1px solid var(--line); }
-    .topbar { display:flex; justify-content:space-between; align-items:center; gap:24px; padding:22px 0; }
-    .brand { font-size:1.05rem; font-weight:800; letter-spacing:.02em; text-decoration:none; }
-    .brand span { color:var(--accent); }
-    nav { display:flex; flex-wrap:wrap; gap:12px 26px; }
-    nav a { color:var(--muted); font-size:.94rem; text-decoration:none; }
-    nav a:hover { color:var(--text); }
-    .hero { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(250px,.65fr); align-items:center; gap:48px; padding:84px 0 88px; }
-    .eyebrow, .kicker { color:var(--accent); font-size:.86rem; font-weight:750; text-transform:uppercase; letter-spacing:.16em; }
-    h1 { max-width:760px; margin:15px 0 23px; font-size:clamp(2.6rem,6vw,5.2rem); line-height:1.08; letter-spacing:-.055em; }
-    h1 em { color:var(--accent); font-style:normal; }
-    .lead { max-width:650px; margin:0; color:var(--muted); font-size:clamp(1.06rem,2vw,1.24rem); line-height:1.65; }
-    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:31px; }
-    .button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:10px 20px; border:1px solid var(--accent); border-radius:6px; background:var(--accent); color:#10212a; font-weight:750; text-decoration:none; transition:transform .2s,background .2s; }
-    .button:hover { color:#10212a; background:#a8f3e9; transform:translateY(-2px); }
-    .button.secondary { color:var(--text); background:transparent; border-color:#7993ab; }
-    .button.secondary:hover { color:var(--accent); border-color:var(--accent); background:#1b3043; }
-    .hero-aside { border:1px solid var(--line); border-radius:12px; padding:28px; background:linear-gradient(145deg,#22364c,#142338); box-shadow:16px 16px 0 #0d1725; }
-    .portrait { display:block; width:92px; height:92px; object-fit:cover; border-radius:50%; border:2px solid var(--accent); margin-bottom:20px; }
-    .hero-aside .small { color:var(--gold); font-size:.77rem; font-weight:750; text-transform:uppercase; letter-spacing:.14em; }
-    .hero-aside strong { display:block; margin:15px 0 24px; font-size:1.55rem; line-height:1.3; letter-spacing:-.035em; }
-    .flow { display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:9px; font-size:.87rem; }
-    .flow span { padding:10px 8px; border:1px solid #5c7388; border-radius:5px; text-align:center; color:#d8e6f2; }
-    .flow b { color:var(--accent); font-size:1.2rem; }
-    section { scroll-margin-top:30px; padding:72px 0; border-top:1px solid var(--line); }
-    .section-head { display:flex; justify-content:space-between; align-items:end; gap:24px; margin-bottom:28px; }
-    h2 { margin:5px 0 0; font-size:clamp(2rem,4vw,2.9rem); line-height:1.15; letter-spacing:-.045em; }
-    .section-head p { max-width:440px; color:var(--muted); margin:0; }
-    .skills-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
-    .card { background:var(--panel); border:1px solid var(--line); border-radius:9px; padding:24px; }
-    .card h3 { margin:0 0 11px; font-size:1.1rem; }
-    .card p { margin:0; color:var(--muted); }
-    .experience { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
-    .role { border-left:3px solid var(--accent); background:var(--panel); padding:25px 28px; }
-    .role small { display:block; color:var(--gold); font-weight:700; letter-spacing:.03em; }
-    .role h3 { margin:10px 0 3px; font-size:1.35rem; }
-    .role .place { color:var(--muted); margin:0 0 16px; }
-    .role ul { margin:0; padding-left:20px; color:#d6e2ed; }
-    .role li + li { margin-top:7px; }
-    .feature { display:grid; grid-template-columns:1fr 1fr; gap:38px; align-items:center; padding:32px; background:var(--panel2); border:1px solid var(--line); border-radius:10px; }
-    .feature h3 { font-size:1.55rem; margin:8px 0 12px; }
-    .feature p { margin:0; color:var(--muted); }
-    .feature ol { margin:0; padding-left:25px; color:#e1eaf2; }
-    .feature li { padding:8px 0 8px 10px; border-bottom:1px solid var(--line); }
-    .feature li:last-child { border:0; }
-    .split { display:grid; grid-template-columns:1fr 1fr; gap:30px; }
-    .split h3 { margin:0 0 10px; font-size:1.25rem; }
-    .split p,.split li { color:var(--muted); }
-    .split ul { padding-left:20px; margin:0; }
-    .contact { display:grid; grid-template-columns:.8fr 1.2fr; gap:54px; }
-    .contact p { color:var(--muted); }
-    .contact-links { display:grid; gap:10px; margin-top:24px; overflow-wrap:anywhere; }
-    form { display:grid; gap:14px; }
-    label { display:block; font-weight:650; margin-bottom:6px; }
-    input,textarea { display:block; width:100%; border:1px solid #637992; border-radius:5px; padding:12px 13px; background:#112136; color:var(--text); font:inherit; }
-    textarea { min-height:135px; resize:vertical; }
-    button { cursor:pointer; justify-self:start; font:inherit; }
-    footer { padding:26px 0 38px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
-    @media (max-width:780px) { .hero,.experience,.feature,.split,.contact { grid-template-columns:1fr; } .hero { padding:55px 0 66px; gap:34px; } .hero-aside { max-width:460px; box-shadow:8px 8px 0 #0d1725; } .skills-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .section-head { display:block; } .section-head p { margin-top:14px; } }
-    @media (max-width:540px) { .wrap { width:min(100% - 30px,1120px); } .topbar { align-items:flex-start; flex-direction:column; gap:10px; } nav { gap:8px 17px; } .skills-grid { grid-template-columns:1fr; } section { padding:54px 0; } .feature { padding:22px; } }
-    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .button { transition:none; } }
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a1116">
+<meta name="description" content="Vamshi Reddy Ravula: data engineering experience, career timeline, and hands-on projects.">
+<title>Vamshi Reddy Ravula | Career in Data</title>
+<style>
+:root{color-scheme:dark;--bg:#0a1116;--panel:#101d25;--line:#263b44;--fg:#edf5ef;--muted:#a4b9b8;--mint:#8cf0bd;--teal:#68dcec;--amber:#f4c47b;--lilac:#c9b1fa;--pink:#faacac;--label:155px;font:16px/1.56 system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% 0%,#112a2a 0,transparent 540px),var(--bg);color:var(--fg)}a{color:inherit}button{font:inherit;color:inherit}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--amber);outline-offset:3px}button,.link{cursor:pointer}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.045em}h1{font-size:clamp(3rem,7.6vw,7rem);font-weight:760;max-width:850px}h2{font-size:clamp(2rem,5vw,3.6rem)}h3{font-size:clamp(1.2rem,2vw,1.6rem)}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}.muted{color:var(--muted)}.mono,.tag,.eyebrow,.index,.axis-scale{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace}.eyebrow,.index{text-transform:uppercase;font-size:.76rem;letter-spacing:.13em;color:var(--mint);font-weight:750}.skip{position:absolute;left:20px;top:-120px}.skip:focus{top:14px;z-index:2;background:var(--panel);padding:10px}.header{border-bottom:1px solid var(--line)}.nav{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{text-decoration:none;font-weight:750;letter-spacing:.12em;font-size:.82rem}.brand i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--mint);margin-right:8px}nav{display:flex;flex-wrap:wrap;gap:8px 20px}nav a{font-size:.86rem;text-decoration:none;color:var(--muted)}nav a:hover{text-decoration:underline;color:var(--fg)}
+.hero{padding:78px 0 49px;display:grid;grid-template-columns:1fr 220px;align-items:end;gap:36px}.hero .eyebrow{margin-bottom:16px}.hero h1 span{color:var(--mint)}.hero .lede{font-size:clamp(1.03rem,2.3vw,1.34rem);max-width:660px;margin:22px 0;color:var(--muted)}.portrait{aspect-ratio:4/4.5;width:100%;object-fit:cover;object-position:center 34%;border:1px solid var(--line);border-radius:18px 18px 18px 2px;background:var(--panel)}.portrait-note{font-size:.74rem;margin:7px 0;color:var(--muted);text-align:right}.actions{display:flex;gap:10px;flex-wrap:wrap}.cta{display:inline-block;text-decoration:none;padding:10px 15px;border-radius:8px;border:1px solid var(--line);font-size:.88rem;font-weight:700}.cta.primary{background:var(--mint);border-color:var(--mint);color:#07170f}.cta:hover{border-color:var(--mint)}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:67px}.stat{padding:16px 18px;border:1px solid var(--line);background:#101d25;border-radius:12px}.stat strong{display:block;font-size:clamp(1.35rem,3vw,2rem);line-height:1.18;letter-spacing:-.05em}.stat span{display:block;font-size:.8rem;color:var(--muted);margin-top:4px}
+section{scroll-margin-top:20px;padding:54px 0;border-top:1px solid var(--line)}.heading{margin-bottom:24px;display:flex;gap:30px;align-items:end;justify-content:space-between}.heading .index{display:block;margin-bottom:8px}.heading p{max-width:385px;color:var(--muted)}.panel{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:20px;min-width:0}.panel h3{margin-bottom:5px}.panel .sub{color:var(--muted);font-size:.85rem}.charts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}.chart-body{display:grid;grid-template-columns:minmax(100px,170px) 1fr;align-items:center;gap:19px;margin:21px 0 13px}.ring,.pie{width:100%;aspect-ratio:1;border-radius:50%;position:relative;background:var(--line)}.ring:before{content:"";position:absolute;inset:20%;border-radius:50%;background:var(--panel)}.ring-info{position:absolute;inset:0;display:grid;place-content:center;text-align:center;text-shadow:0 0 0 transparent}.ring-info strong{font-size:clamp(1.05rem,2vw,1.48rem);line-height:1}.ring-info span{font-size:.68rem;color:var(--muted)}.legend{display:grid;gap:6px}.legend button{display:grid;grid-template-columns:10px 1fr auto;align-items:center;gap:7px;text-align:left;background:transparent;border:1px solid transparent;padding:3px 5px;border-radius:6px;font-size:.83rem}.legend button:hover,.legend button[aria-pressed=true]{background:#172a32;border-color:var(--line)}.legend .dot{width:8px;height:8px;border-radius:50%}.legend .value{color:var(--muted);white-space:nowrap;font-size:.75rem}.chart-status{font-size:.78rem;color:var(--muted);min-height:1.45em}
+.analytics{display:grid;grid-template-columns:1fr;gap:12px}.analytics .panel{min-height:260px}.controls{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 4px}.controls button{background:transparent;border:1px solid var(--line);border-radius:40px;padding:5px 10px;font-size:.78rem}.controls button[aria-pressed=true]{background:var(--mint);color:#081911;border-color:var(--mint)}.timeline-scroll{overflow-x:auto;padding:5px 1px 10px}.timeline-inner{min-width:680px}.time-row{display:grid;grid-template-columns:var(--label) 1fr;align-items:center;min-height:35px;gap:8px}.time-label{font-size:.8rem}.time-label b{display:block;font-weight:700}.time-label small{color:var(--muted)}.track{height:25px;position:relative;background:repeating-linear-gradient(to right,#2a3f47 0,#2a3f47 1px,transparent 1px,transparent 8.333%);border-right:1px solid #2a3f47}.time-bar{position:absolute;top:3px;height:19px;border:0;padding:0 3px;border-radius:4px;font-size:.68rem;overflow:hidden;white-space:nowrap;color:#07171b;font-weight:800}.time-bar[data-track=education]{background:var(--amber)}.time-bar[data-region=India]{background:var(--teal)}.time-bar[data-region=US]{background:var(--mint)}.time-bar[aria-pressed=true]{box-shadow:0 0 0 2px var(--fg);z-index:1}.axis-scale{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));color:var(--muted);font-size:.68rem}.detail{margin-top:7px;border-left:2px solid var(--mint);background:#162730;padding:12px 14px;border-radius:0 8px 8px 0;min-height:84px}.detail strong{display:block}.detail p{font-size:.82rem;color:#c1d2d0;margin-top:3px}
+.line-wrap{margin:14px 0 5px}.line-wrap svg{width:100%;height:auto;overflow:visible;display:block}.line-wrap text{fill:var(--muted);font-size:12px;font-family:ui-monospace,monospace}.line-wrap .grid{stroke:var(--line);stroke-width:1}.line-wrap .jobline{stroke:var(--mint);stroke-width:3;fill:none;stroke-linejoin:round}.line-wrap .endpoint{fill:var(--mint)}details{margin-top:14px;font-size:.83rem;color:var(--muted)}summary{cursor:pointer;color:var(--fg)}details p{margin-top:7px;max-width:860px}
+.project-grid{display:grid;grid-template-columns:1.38fr 1fr;gap:12px}.project{padding:25px;display:flex;flex-direction:column;gap:12px}.project.hero-project{background:linear-gradient(150deg,#15303a,#101d25 65%)}.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{font-size:.7rem;color:var(--teal);padding:3px 7px;border:1px solid var(--line);border-radius:5px}.project p,.story p{color:#b7ccca}.project .actions{margin-top:auto;padding-top:7px}.story{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}.story article{padding:16px 18px;border-left:2px solid var(--line)}.story article h3{margin:6px 0 9px}.story article p{font-size:.92rem}.contact-form{display:grid;gap:9px;max-width:530px;margin:12px 0}.contact-form label{display:block}.contact-form input,.contact-form textarea{display:block;width:100%;padding:9px;margin-top:4px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg);font:inherit}.contact-form button{justify-self:start}.foot{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;padding:20px 0 35px;color:var(--muted);font-size:.8rem}
+@media(max-width:860px){.hero{grid-template-columns:1fr 168px}.chart-body{grid-template-columns:minmax(84px,125px) 1fr;gap:11px}.legend .value{font-size:.7rem}.heading{align-items:start}.heading p{max-width:295px}}
+@media(max-width:650px){.wrap{width:calc(100% - 28px)}.nav{align-items:flex-start;flex-direction:column;gap:6px;justify-content:center;padding:9px 0}.hero{grid-template-columns:1fr;padding:43px 0 27px;gap:17px}.hero aside{display:none}.stats{grid-template-columns:1fr 1fr;margin-bottom:40px}.stat{padding:12px}.heading{display:block}.heading p{margin-top:10px}.charts,.project-grid,.story{grid-template-columns:1fr}.chart-body{grid-template-columns:minmax(95px,140px) 1fr}.panel{padding:15px}.legend button{font-size:.8rem}section{padding:38px 0}.line-wrap text{font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <div class="wrap topbar">
-      <a class="brand" href="#top">Vamshi<span>.</span></a>
-      <nav aria-label="Main navigation">
-        <a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Project</a><a href="#about">About</a><a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-  <main id="main">
-    <div class="wrap hero" id="top">
-      <div>
-        <div class="eyebrow">Data engineer · Microsoft Fabric · Azure · Spark</div>
-        <h1>Turning raw data into <em>reliable insight.</em></h1>
-        <p class="lead">I’m Vamshi Reddy. I build data pipelines with Microsoft Fabric, Azure Databricks, and Kafka, from ERP and streaming ingestion to validated datasets for finance and analytics.</p>
-        <div class="actions">
-          <a class="button" href="#projects">Explore my work</a>
-          <a class="button secondary" href="resume.pdf">View résumé</a>
-        </div>
-      </div>
-      <aside class="hero-aside" aria-label="How I work">
-        <img class="portrait" src="profile.png" alt="Portrait of Vamshi Reddy"><div class="small">What I work on</div>
-        <strong>From source systems to useful datasets.</strong>
-        <div class="flow"><span>Ingest</span><b aria-hidden="true">→</b><span>Transform</span><span>Validate</span><b aria-hidden="true">→</b><span>Analyze</span></div>
-      </aside>
-    </div>
-    <section id="skills"><div class="wrap">
-      <div class="section-head"><div><div class="kicker">01 / Toolkit</div><h2>Technical skills</h2></div><p>Tools I use to move, process, check, and present data.</p></div>
-      <div class="skills-grid">
-        <div class="card"><h3>Data processing</h3><p>Apache Spark, PySpark, Kafka, Hadoop, Hive, ETL and streaming workflows</p></div>
-        <div class="card"><h3>Cloud &amp; storage</h3><p>Microsoft Fabric (Lakehouse, Warehouse, notebooks), Azure Data Factory, Databricks, ADLS, Synapse, Snowflake</p></div>
-        <div class="card"><h3>Analytics &amp; code</h3><p>SQL, Python, Power BI, Tableau, shell scripting, AutoSys</p></div>
-      </div>
-    </div></section>
-    <section id="experience"><div class="wrap">
-      <div class="section-head"><div><div class="kicker">02 / Career</div><h2>Experience</h2></div></div>
-      <div class="experience">
-        <article class="role"><small>Jan 2026 – Present</small><h3>Data Engineering at Elessent Clean Technologies</h3><p class="place">St. Louis, Missouri</p><ul><li>Built a reusable Microsoft Fabric framework to ingest ERP data from REST APIs into a Lakehouse, with incremental loads and retries.</li><li>Used SQL and PySpark to transform data and added reconciliation checks for missing records, duplicates, and source-to-target variances.</li><li>Built semantic models and 5+ Power BI dashboards for finance and operations, saving about 3–4 hours of reporting prep per week.</li></ul></article>
-        <article class="role"><small>Dec 2022 – Dec 2023</small><h3>Data Engineer</h3><p class="place">TCS · Hyderabad</p><ul><li>Built batch and streaming ETL pipelines with Kafka and Spark.</li><li>Used HDFS to support large-scale analytics workloads.</li><li>Scheduled and automated data jobs with AutoSys.</li></ul></article>
-        <article class="role"><small>Jan 2020 – Jul 2022</small><h3>Data Engineer</h3><p class="place">Capgemini · Bengaluru</p><ul><li>Built Azure Data Factory pipelines for a quick-service restaurant client.</li><li>Prepared clean datasets for business intelligence and machine learning.</li><li>Worked with distributed teams to support analytics delivery.</li></ul></article>
-      </div>
-    </div></section>
-    <section id="projects"><div class="wrap">
-      <div class="section-head"><div><div class="kicker">03 / Selected project</div><h2>PySpark transformations</h2></div></div>
-      <article class="feature"><div><div class="kicker">Python · PySpark</div><h3>Processing data with Spark</h3><p>A collection of PySpark transformation examples, with code available in my GitHub project.</p></div><div><p>Explore examples of data preparation and transformation in the project repository.</p><p style="margin-top:20px"><a class="button secondary" href="https://github.com/vamshiravular/myproject">View project on GitHub</a></p></div></article>
-    </div></section>
-    <section id="about"><div class="wrap">
-      <div class="section-head"><div><div class="kicker">04 / Background</div><h2>Education &amp; recognition</h2></div></div>
-      <div class="split"><div><h3>University of Central Missouri</h3><p>Master’s in Big Data Analytics · 2024–2025</p><p>Research paper: “Advancements in Real-Time Processing Frameworks for Big Data Analytics.”</p></div><div><h3>Awards &amp; certifications</h3><ul><li>Microsoft Certified: Fabric Data Engineer Associate</li><li>Rising Star Award · Capgemini</li><li>On the Spot Award · TCS</li><li>HackerRank SQL (Basic)</li><li>Coursera: Programming for Everybody (Python)</li></ul></div></div>
-    </div></section>
-    <section id="contact"><div class="wrap contact">
-      <div><div class="kicker">05 / Get in touch</div><h2>Let’s connect.</h2><p>Have a data engineering role or a project in mind? Reach me by email, LinkedIn, or this form.</p><div class="contact-links"><a href="mailto:ravulavamshireddy3@gmail.com">ravulavamshireddy3@gmail.com</a><a href="https://www.linkedin.com/in/ravula-vamshi/" rel="noopener noreferrer">LinkedIn profile</a><a href="https://github.com/vamshiravular" rel="noopener noreferrer">GitHub profile</a></div></div>
-      <form action="https://formspree.io/f/myzwqdpr" method="post"><div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div><div><label for="email">Email</label><input id="email" type="email" name="_replyto" autocomplete="email" required></div><div><label for="message">Message</label><textarea id="message" name="message" required></textarea></div><button class="button" type="submit">Send message</button></form>
-    </div></section>
-  </main>
-  <footer><div class="wrap">© <span id="year">2026</span> Vamshi Reddy</div></footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap nav"><a class="brand" href="#top"><i></i> VRR / DATA ENGINEERING</a><nav aria-label="Main navigation"><a href="#dashboard">Career dashboard</a><a href="#projects">Projects</a><a href="#story">My story</a><a href="#contact">Contact</a></nav></div></header>
+<main id="main" class="wrap">
+<div class="hero" id="top"><div><p class="eyebrow">Vamshi Reddy Ravula / Greater St. Louis</p><h1>My career,<br><span>plotted.</span></h1><p class="lede">I build pipelines people can trust. My work has taken me from product survey data in India to banking streams, retail analytics, and Microsoft Fabric pipelines for finance teams in the U.S.</p><div class="actions"><a class="cta primary" href="#dashboard">Explore my career</a><a class="cta" href="https://vamshiravular.github.io/vamshireddy.github.io/resume.pdf">View résumé (PDF)</a></div></div><aside><img class="portrait" src="https://vamshiravular.github.io/vamshireddy.github.io/profile.png" alt="Portrait of Vamshi Reddy Ravula"><p class="portrait-note mono">ST. LOUIS, MISSOURI / US</p></aside></div>
+<div class="stats"><div class="stat"><strong id="stat-total">5+ years</strong><span>Work shown on this page</span></div><div class="stat"><strong>2 countries</strong><span>India and United States</span></div><div class="stat"><strong>5+ dashboards</strong><span>Finance and operations at Elessent</span></div><div class="stat"><strong>3–4 hrs/week</strong><span>Reporting prep saved at Elessent</span></div></div>
+<section id="dashboard"><div class="heading"><div><span class="index">01 / Career dashboard</span><h2>Where I worked and studied</h2></div><p>See where I worked, how long each role lasted, and where education fits into the journey.</p></div>
+<div class="charts">
+<article class="panel"><h3>Work by country</h3><p class="sub">Completed calendar months shown · provisional split</p><div class="chart-body"><div class="ring" id="region-chart" aria-hidden="true"><div class="ring-info"><strong id="ring-center">—</strong><span id="ring-label">work tracked</span></div></div><div class="legend" id="region-legend" aria-label="Work by country"></div></div><p class="chart-status" id="region-status" aria-live="polite">Select a country for its share of work shown.</p></article>
+<article class="panel"><h3>Work by employer</h3><p class="sub">Share of credited work months, excluding study</p><div class="chart-body"><div class="pie" id="employer-chart" aria-hidden="true"></div><div class="legend" id="employer-legend" aria-label="Work by employer"></div></div><p class="chart-status" id="employer-status" aria-live="polite">Select an employer to see tenure.</p></article>
+</div>
+<div class="analytics">
+<article class="panel"><h3>Career timeline</h3><p class="sub">Select a bar for the role or education milestone. Scroll sideways on small screens.</p><div class="controls" id="timeline-controls" aria-label="Filter timeline"><button type="button" data-filter="all" aria-pressed="true">All milestones</button><button type="button" data-filter="India" aria-pressed="false">India</button><button type="button" data-filter="US" aria-pressed="false">United States</button><button type="button" data-filter="education" aria-pressed="false">Education</button></div><div class="timeline-scroll" role="region" aria-label="Scrollable timeline" tabindex="0"><div id="timeline" class="timeline-inner"></div></div><div class="detail" id="timeline-detail" aria-live="polite"></div></article>
+<article class="panel"><h3>Experience over time</h3><p class="sub">Cumulative work months. Flat stretches indicate gaps or study without a listed role.</p><div class="line-wrap" id="line-chart"></div><p class="chart-status" id="line-summary"></p></article>
+</div>
+<details><summary>How the numbers are counted</summary><p>Based on résumé and LinkedIn dates at month precision. Each completed calendar month with a listed role counts once across employers, even when two entries share a month; a shared month is attributed to the role that starts in it. Current role counted through November 2026. Education and gaps are excluded from work totals. The bachelor’s dates are year-only. MetrixLab is provisionally grouped under India and Quest Global under the U.S.; this split is pending confirmation.</p></details>
+<noscript><p class="muted">Enable JavaScript to view the charts. The work history is available in the linked résumé, and the project links below work without JavaScript.</p></noscript>
+</section>
+<section id="projects"><div class="heading"><div><span class="index">02 / Selected projects</span><h2>What I build outside work</h2></div><p>Two projects, from shaping data in Spark to making public information easier to explore.</p></div><div class="project-grid">
+<article class="project panel hero-project"><p class="eyebrow">In development / Civic information</p><h3>Hyderabad Everyday</h3><p>An interactive Hyderabad property map and a searchable English/Telugu guide to public services. The app generates five topic pages from structured guide data. The map separates administrative boundaries from price figures and does not present unverified prices as market data.</p><div class="tags"><span class="tag">GeoJSON</span><span class="tag">JavaScript</span><span class="tag">Structured content</span><span class="tag">Data provenance</span></div><div class="actions"><a class="cta primary" href="https://vamshiravular.github.io/hyderabad-property-data/">Open static demo</a><a class="cta" href="https://github.com/vamshiravular/hyderabad-property-data">Read the code</a></div></article>
+<article class="project panel"><p class="eyebrow">Code sample / Data transformation</p><h3>PySpark transformations</h3><p>A compact Python and Spark example repository for preparing and transforming datasets. It is a code sample, not a claim of a deployed pipeline.</p><div class="tags"><span class="tag">Python</span><span class="tag">PySpark</span></div><div class="actions"><a class="cta" href="https://github.com/vamshiravular/myproject">Explore the repository</a></div></article>
+</div></section>
+<section id="story"><div class="heading"><div><span class="index">03 / My story</span><h2>From survey responses to data platforms</h2></div></div><div class="story">
+<article><span class="index">01 / Survey data</span><h3>Start with the question</h3><p>My first role was in product research. I programmed surveys, then helped turn the responses into visuals and reports that clients could use to evaluate their products.</p></article>
+<article><span class="index">02 / Retail and banking</span><h3>Make the data move</h3><p>At Capgemini I built Azure pipelines for retail data. At TCS I worked on a different kind of problem: supporting both batch and Kafka streaming workflows for banking analytics.</p></article>
+<article><span class="index">03 / U.S. and Fabric</span><h3>Build it once, reuse it</h3><p>After completing my master’s in Big Data Analytics, I built a configurable ingestion framework at Elessent. A Warehouse configuration table and reusable notebooks replaced source-specific ingestion logic.</p></article>
+</div></section>
+<section id="contact"><div class="heading"><div><span class="index">04 / Get in touch</span><h2>Let’s talk data engineering.</h2></div><div class="actions"><a class="cta primary" href="https://www.linkedin.com/in/ravula-vamshi/">LinkedIn</a><a class="cta" href="https://github.com/vamshiravular">GitHub</a><a class="cta" href="mailto:ravulavamshireddy3@gmail.com">Email</a></div></div><p class="muted">Microsoft Certified: Fabric Data Engineer Associate</p><details><summary>Send a message</summary><form class="contact-form" action="https://formspree.io/f/myzwqdpr" method="post"><label>Name<input name="name" autocomplete="name" required></label><label>Email<input name="_replyto" type="email" autocomplete="email" required></label><label>Message<textarea name="message" rows="4" required></textarea></label><button class="cta primary" type="submit">Send message</button></form></details></section>
+</main>
+<footer class="wrap foot"><span>Vamshi Reddy Ravula</span><span class="mono">CAREER SNAPSHOT / NOV 2026</span></footer>
+<script>
+'use strict';
+const data = [
+ {id:'btech',name:'Bachelor’s',meta:'India · 2015–2019',start:'2015-01',end:'2019-01',track:'education',region:'India',title:'B.Tech, Electrical and Electronics Engineering',story:'Anurag Group of Institutions. LinkedIn lists the dates by year only (2015–2019).'},
+ {id:'metrix',name:'MetrixLab',meta:'India · Jun 2019–Jan 2020',start:'2019-06',end:'2020-01',track:'work',region:'India',color:'#f4c47b',title:'Data and Programming Analyst',story:'Programmed product research surveys, then turned response data into Excel, Power BI, and PowerPoint reports.'},
+ {id:'cap',name:'Capgemini',meta:'India · Jan 2020–Jul 2022',start:'2020-01',end:'2022-07',track:'work',region:'India',color:'#68dcec',title:'Azure Data Engineer',story:'Built Azure Data Factory pipelines from S3 to ADLS and used Databricks and PySpark to prepare sales and finance datasets for retail analytics.'},
+ {id:'tcs',name:'TCS',meta:'India · Dec 2022–Dec 2023',start:'2022-12',end:'2023-12',track:'work',region:'India',color:'#c9b1fa',title:'Data Engineer',story:'Supported Hive batch ETL and Kafka streaming for banking data, with AutoSys scheduling and production validation.'},
+ {id:'ms',name:'Master’s',meta:'US · Jan 2024–May 2025',start:'2024-01',end:'2025-05',track:'education',region:'US',title:'MS, Big Data Analytics',story:'University of Central Missouri, Warrensburg. Completed the degree in May 2025.'},
+ {id:'quest',name:'Quest Global',meta:'US · Jun 2025–Jan 2026',start:'2025-06',end:'2026-01',track:'work',region:'US',color:'#faacac',title:'AI Data Analyst',story:'Automated financial reconciliation using Python and Power Automate and prepared curated datasets for reporting.'},
+ {id:'elessent',name:'Elessent',meta:'US · Jan 2026–Present',start:'2026-01',end:'2026-11',track:'work',region:'US',color:'#8cf0bd',title:'Data engineering at Elessent Clean Technologies',story:'Built metadata-driven ERP ingestion in Microsoft Fabric and reconciliation checks for trusted reporting. Power BI dashboards saved about 3–4 hours of reporting preparation per week.'}
+];
+const byId = id => document.getElementById(id);
+const idx = s => {const [y,m]=s.split('-').map(Number);return y*12+m-1};
+const first=idx('2015-01'),last=idx('2026-12'),work=data.filter(x=>x.track==='work'),credit=new Map();
+for(const row of work)for(let m=idx(row.start);m<=idx(row.end);m++)credit.set(m,row);
+const counts=Object.fromEntries(work.map(x=>[x.id,0]));
+const regions={India:0,US:0};
+for(const row of credit.values()){counts[row.id]++;regions[row.region]++}
+const total=credit.size,fmt=n=>[n>=12?Math.floor(n/12)+'y':'',n%12?n%12+'m':''].filter(Boolean).join(' ')||'0m';
+const regionRows=[{label:'India',color:'#68dcec',n:regions.India},{label:'United States',color:'#8cf0bd',n:regions.US}];
+const empRows=[...work].reverse().map(r=>({label:r.name,color:r.color,n:counts[r.id]}));
+byId('stat-total').textContent=fmt(total);byId('ring-center').textContent=fmt(total);
+const el=(tag,s)=>{const e=document.createElement(tag);if(s!=null)e.textContent=s;return e};
+function makeChart(rows,chart,legend,status,ring){
+ let cumulative=0;
+ chart.style.background='conic-gradient('+rows.map(r=>{const p1=cumulative;cumulative+=r.n/total*100;return r.color+' '+p1+'% '+cumulative+'%'}).join(',')+')';
+ for(const r of rows){
+  const btn=el('button');btn.type='button';btn.setAttribute('aria-pressed','false');
+  const dot=el('span');dot.className='dot';dot.style.background=r.color;
+  const val=el('span',fmt(r.n));val.className='value';
+  btn.append(dot,el('span',r.label),val);legend.append(btn);
+  btn.addEventListener('click',()=>{
+   const toggle=btn.getAttribute('aria-pressed')==='true';
+   for(const b of legend.querySelectorAll('button'))b.setAttribute('aria-pressed','false');
+   btn.setAttribute('aria-pressed',String(!toggle));
+   status.textContent=toggle?'Select a label to inspect its share.':r.label+': '+r.n+' credited months ('+(r.n/total*100).toFixed(1)+'% of work shown).';
+   if(ring){byId('ring-center').textContent=fmt(toggle?total:r.n);byId('ring-label').textContent=toggle?'work tracked':r.label}
+  });
+ }
+}
+makeChart(regionRows,byId('region-chart'),byId('region-legend'),byId('region-status'),true);
+makeChart(empRows,byId('employer-chart'),byId('employer-legend'),byId('employer-status'),false);
+let selected='elessent';
+function detail(row){
+ selected=row.id;
+ const p=byId('timeline-detail');
+ p.replaceChildren(el('strong',row.name+' · '+row.title),el('p',row.meta+' | '+row.story));
+ for(const b of byId('timeline').querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.id===selected));
+}
+function timeline(filter){
+ const parent=byId('timeline');parent.replaceChildren();
+ const rows=data.filter(r=>filter==='all'||(filter==='education'?r.track==='education':r.region===filter));
+ const axis=el('div');axis.className='time-row';axis.append(el('span','Year'));
+ const ticks=el('div');ticks.className='axis-scale';for(let y=2015;y<=2026;y++)ticks.append(el('span',y));axis.append(ticks);parent.append(axis);
+ for(const r of rows){
+  const row=el('div');row.className='time-row';
+  const label=el('div');label.className='time-label';label.append(el('b',r.name),el('small',r.track==='education'?'Education':(r.region==='US'?'United States':r.region)));row.append(label);
+  const lane=el('div');lane.className='track';const bar=el('button');bar.className='time-bar';bar.type='button';
+  bar.dataset.id=r.id;bar.dataset.track=r.track;bar.dataset.region=r.region;
+  bar.style.left=((idx(r.start)-first)/(last-first+1)*100)+'%';
+  bar.style.width=((idx(r.end)-idx(r.start)+1)/(last-first+1)*100)+'%';
+  bar.setAttribute('aria-label',r.name+', '+r.meta+', show details');bar.title=r.meta;
+  bar.addEventListener('click',()=>detail(r));lane.append(bar);row.append(lane);parent.append(row);
+ }
+ detail(rows.find(r=>r.id===selected)||rows.at(-1));
+}
+for(const b of byId('timeline-controls').querySelectorAll('button'))b.addEventListener('click',()=>{
+ for(const other of byId('timeline-controls').querySelectorAll('button'))other.setAttribute('aria-pressed',String(other===b));
+ timeline(b.dataset.filter);
+});
+timeline('all');
+const start=idx('2019-06'),end=idx('2026-11'),svgNS='http://www.w3.org/2000/svg';
+const sv=(name,attrs,content)=>{const e=document.createElementNS(svgNS,name);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(content!=null)e.textContent=content;return e};
+const svg=sv('svg',{viewBox:'0 0 790 210',role:'img','aria-labelledby':'line-title line-description'});
+svg.append(sv('title',{id:'line-title'},'Cumulative work experience from 2019 through November 2026'),sv('desc',{id:'line-description'},'Work grows to '+total+' calendar months, with flat stretches during gaps or study.'));
+const max=Math.ceil(total/12)*12,x=m=>39+(m-start)/(end-start)*734,y=n=>171-n/max*155;
+for(let n=0;n<=max;n+=12){svg.append(sv('line',{x1:39,x2:773,y1:y(n),y2:y(n),class:'grid'}),sv('text',{x:32,y:y(n)+4,'text-anchor':'end'},n/12+'y'))}
+for(let yr=2020;yr<=2026;yr++){const xx=x(idx(yr+'-01'));svg.append(sv('text',{x:xx,y:195,'text-anchor':'middle'},yr))}
+let sum=0,points=['39,171'];
+for(let m=start;m<=end;m++){if(credit.has(m))sum++;points.push([x(m),y(sum)].map(z=>z.toFixed(2)).join(','))}
+svg.append(sv('polyline',{points:points.join(' '),class:'jobline'}),sv('circle',{cx:x(end),cy:y(sum),r:5,class:'endpoint'}));
+byId('line-chart').append(svg);
+byId('line-summary').textContent='Through November 2026: '+total+' distinct work months ('+fmt(total)+'). Education is shown above, not added to this total.';
+</script>
 </body>
 </html>
